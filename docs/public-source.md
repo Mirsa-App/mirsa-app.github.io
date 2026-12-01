@@ -54,3 +54,13 @@ No actual install or iPhone deep-link test has been performed. Test source impor
 After Alaa approves, merge this branch to main; the existing Pages workflow copies apps.json and mirsa-source.css to the website. Verify the live JSON and one-tap buttons after deployment. Do not change the current legacy source URL or delete its other apps.
 
 This feed is deliberately pinned. It does not silently promote new releases. For every future public release, verify draft=false and prerelease=false, download the official asset, check GitHub digest and byte count, read actual IPA Info.plist/permissions/entitlements, update both apps.json and the provenance record, then run validation before publishing. Never use unpublished test IPAs.
+
+## Approved Setup addition, 2026-12-01
+
+Alaa approved copying com.alaa.mirsa.setup exactly from https://mirsa-source.mooo.com/source.json and publishing directly to main. apps.json now contains only Mirsa and Mirsa Setup, never Alaa Player. The Setup object is preserved without edits, including all seven upstream version records. The validator checks its canonical object hash against docs/setup-source-verification.json, in addition to the separate modern Mirsa validation.
+
+Downloaded public Setup 2.5 is 28,306,264 bytes; SHA256 875a5838a759407065451a554e8918ea03557123d4b639b0a1b9a99e4897816b matches the GitHub release asset digest. IPA plist confirms com.alaa.mirsa.setup, version 2.5, build 6.1.1, iOS 18.0. All current download URLs and sizes match upstream.
+
+Upstream limitations are preserved, not silently repaired. Setup has no appPermissions object, so modern AltStore Classic installation is not certified. Its old version entries reuse the current mutable IPA URL and their historical size/version declarations do not match today's bytes. Only latest Setup 2.5 is live-byte verified. No device installation test.
+
+Run the validator with --ipa /path/to/Mirsa.ipa --setup-ipa /path/to/Mirsa-Setup.ipa to verify both downloaded packages. Earlier Mirsa-only approval/pinning notes above describe the initial publication; this approved addition supersedes that one-app scope.

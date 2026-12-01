@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-12-01",
+  "upstreamURL": "https://mirsa-source.mooo.com/source.json",
+  "bundleIdentifier": "com.alaa.mirsa.setup",
+  "entrySHA256": "d4e800d22b775d6ecd6d9bcd0bbed6e987d1cc8c3adde59da8112c27a2897706",
+  "downloadURL": "https://github.com/Alaaaya/Mirsa/releases/download/setup/Mirsa-Setup.ipa",
+  "size": 28306264,
+  "sha256": "875a5838a759407065451a554e8918ea03557123d4b639b0a1b9a99e4897816b",
+  "githubDigest": "sha256:875a5838a759407065451a554e8918ea03557123d4b639b0a1b9a99e4897816b",
+  "version": "2.5",
+  "buildVersion": "6.1.1",
+  "minOSVersion": "18.0",
+  "exactUpstreamCopy": true,
+  "historicalVersionsWarning": "All seven upstream versions reuse the same mutable IPA URL. Only latest 2.5 bytes and metadata verified. Older version size/version metadata does not describe the current asset. Preserved exactly as requested.",
+  "permissionsWarning": "Upstream Setup entry has no appPermissions declaration. Preserved exactly as requested, not independently certified for AltStore Classic install."
+}

@@ -55,10 +55,35 @@ SCHEMA = {
 }
 
 
-def validate(ipa=None):
+def validate(ipa=None, setup_ipa=None):
     feed = json.loads((ROOT / "apps.json").read_text())
-    Draft202012Validator(SCHEMA, format_checker=FormatChecker()).validate(feed)
-    assert len(feed["apps"]) == 1
+    assert [a["bundleIdentifier"] for a in feed["apps"]] == [
+        "com.alaa.mirsa", "com.alaa.mirsa.setup"
+    ]
+    # Mirsa uses the modern contract. Setup is intentionally an exact upstream
+    # legacy entry, including its missing appPermissions and historical URLs.
+    Draft202012Validator(SCHEMA, format_checker=FormatChecker()).validate(
+        {**feed, "apps": [feed["apps"][0]]}
+    )
+    setup = feed["apps"][1]
+    setup_schema = {**APP, "required": [k for k in APP["required"] if k != "appPermissions"]}
+    Draft202012Validator(setup_schema, format_checker=FormatChecker()).validate(setup)
+    setup_proof = json.loads((ROOT / "docs/setup-source-verification.json").read_text())
+    canonical = json.dumps(setup, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
+    assert hashlib.sha256(canonical).hexdigest() == setup_proof["entrySHA256"]
+    for key in ["downloadURL", "size", "version"]:
+        assert setup[key] == setup["versions"][0][key] == setup_proof[key]
+    if setup_ipa:
+        path = pathlib.Path(setup_ipa)
+        assert path.stat().st_size == setup_proof["size"]
+        assert hashlib.sha256(path.read_bytes()).hexdigest() == setup_proof["sha256"]
+        with zipfile.ZipFile(path) as archive:
+            entry = next(n for n in archive.namelist()
+                         if n.count("/") == 2 and n.endswith("/Info.plist"))
+            setup_info = plistlib.loads(archive.read(entry))
+        assert setup_info["CFBundleIdentifier"] == setup["bundleIdentifier"]
+        assert setup_info["CFBundleShortVersionString"] == setup_proof["version"]
+        assert setup_info["CFBundleVersion"] == setup_proof["buildVersion"]
     app = feed["apps"][0]
     proof = json.loads((ROOT / "docs/public-source-verification.json").read_text())
     assert not proof["draft"] and not proof["prerelease"]
@@ -95,4 +120,6 @@ def validate(ipa=None):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--ipa", help="Also verify a downloaded public IPA")
-    validate(parser.parse_args().ipa)
+    parser.add_argument("--setup-ipa", help="Verify downloaded public Setup IPA")
+    args = parser.parse_args()
+    validate(args.ipa, args.setup_ipa)
