@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-12-01",
+  "releaseURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/tag/2.9.6",
+  "draft": false,
+  "prerelease": false,
+  "tag": "2.9.6",
+  "ipa": {
+    "downloadURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/2.9.6/Mirsa.ipa",
+    "size": 30783306,
+    "sha256": "16324ea79d1f62027e180c9092f3ea3a8fa7b265d842f68b01cfe273254b1438",
+    "version": "2.9.6",
+    "buildVersion": "8.536.1",
+    "minOSVersion": "18.0"
+  },
+  "bundleIdentifier": "com.alaa.mirsa",
+  "sourceArchive": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/2.9.6/Mirsa-2.9.6-source.tar.gz",
+  "sourceSHA256": "c09d620f167139c97d31a8721b4b3ef0ad586bb165c5658cda83be76973182c0",
+  "sourceRevision": "3191476ccb9c3640c2286015bd3741f357e20a3f",
+  "entitlements": {
+    "Payload/Mirsa.app/Mirsa": {
+      "com.apple.security.application-groups": [
+        "group.com.alaa.mirsa"
+      ]
+    }
+  },
+  "privacyKeys": [
+    "NSBluetoothAlwaysUsageDescription",
+    "NSCalendarsUsageDescription",
+    "NSCameraUsageDescription",
+    "NSContactsUsageDescription",
+    "NSFaceIDUsageDescription",
+    "NSLocalNetworkUsageDescription",
+    "NSLocationWhenInUseUsageDescription",
+    "NSMicrophoneUsageDescription",
+    "NSMotionUsageDescription",
+    "NSPhotoLibraryAddUsageDescription",
+    "NSPhotoLibraryUsageDescription",
+    "NSSpeechRecognitionUsageDescription"
+  ]
+}

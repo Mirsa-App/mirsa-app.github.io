@@ -1,0 +1,16 @@
+.mirsa-source-panel{background:#201b34;color:#f7f4ff;border:1px solid #665089;border-radius:28px;padding:clamp(22px,4vw,42px);display:grid;gap:20px;box-shadow:0 14px 42px #24144215}
+.mirsa-source-panel p{margin:0;line-height:1.8}
+.mirsa-source-heading{display:flex;align-items:center;gap:18px}
+.mirsa-source-heading img{border-radius:16px;flex-shrink:0}
+.mirsa-source-heading h2{margin:4px 0 8px;font-size:clamp(24px,4vw,36px);line-height:1.35;color:#fff}
+.mirsa-source-panel .x-eyebrow{color:#c8b1ff}
+.mirsa-source-actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.mirsa-source-button{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:14px;padding:12px 10px;background:#7853c8;border:1px solid #ad8be8;color:#fff;text-decoration:none;font-weight:650;text-align:center;transition:background .15s}
+.mirsa-source-button:hover{background:#8a63da}
+.mirsa-source-button:focus-visible{outline:3px solid #e0cdff;outline-offset:4px}
+.mirsa-source-panel .x-copy{min-width:0;flex-wrap:wrap;background:#151023;border:1px solid #665089;color:#f7f4ff}
+.mirsa-source-panel code{overflow-wrap:anywhere;word-break:break-word;white-space:normal}
+.mirsa-source-panel .x-copybtn{color:#fff;background:#4e3679;min-height:44px}
+.mirsa-source-note{font-size:14px;color:#d6cbe9}
+@media(max-width:640px){.mirsa-source-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.mirsa-source-heading{align-items:flex-start}.mirsa-source-heading img{width:52px;height:52px}}
+@media(prefers-reduced-motion:reduce){.mirsa-source-button{transition:none}}
