@@ -1,0 +1,70 @@
+{
+  "name": "Mirsa",
+  "identifier": "com.alaa.mirsa.public-source",
+  "sourceURL": "https://Mirsa-App.github.io/apps.json",
+  "iconURL": "https://github.com/Alaaaya/Mirsa/releases/download/setup/Mirsa.png",
+  "website": "https://Mirsa-App.github.io/",
+  "tintColor": "7957D5",
+  "apps": [
+    {
+      "name": "Mirsa",
+      "bundleIdentifier": "com.alaa.mirsa",
+      "developerName": "Alaa",
+      "subtitle": "مرسى لتطبيقاتك | Your apps, with Mirsa",
+      "localizedDescription": "مرسى لتوقيع وتثبيت تطبيقات IPA على آيفون، وإدارة التطبيقات والإضافات بواجهة عربية وإنجليزية. يحتاج التثبيت عبر الموقّع إلى إعداداته وحسابك أو شهادتك الخاصة.\n\nMirsa helps you sign and install IPA apps on iPhone and manage apps and tweaks in Arabic and English. Installation through a sideloading app requires that app’s setup and your own account or signing certificate.",
+      "iconURL": "https://github.com/Alaaaya/Mirsa/releases/download/setup/Mirsa.png",
+      "tintColor": "7957D5",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/Alaaaya/Mirsa/main/assets/branding/ar-home.jpg",
+        "https://raw.githubusercontent.com/Alaaaya/Mirsa/main/assets/branding/ar-tools.jpg",
+        "https://raw.githubusercontent.com/Alaaaya/Mirsa/main/assets/branding/en-home.jpg",
+        "https://raw.githubusercontent.com/Alaaaya/Mirsa/main/assets/branding/en-tools.jpg"
+      ],
+      "screenshots": {
+        "iphone": [
+          "https://raw.githubusercontent.com/Alaaaya/Mirsa/main/assets/branding/ar-home.jpg",
+          "https://raw.githubusercontent.com/Alaaaya/Mirsa/main/assets/branding/ar-tools.jpg",
+          "https://raw.githubusercontent.com/Alaaaya/Mirsa/main/assets/branding/en-home.jpg",
+          "https://raw.githubusercontent.com/Alaaaya/Mirsa/main/assets/branding/en-tools.jpg"
+        ]
+      },
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "An app running in the Mirsa Container wants to use Bluetooth.",
+          "NSCalendarsUsageDescription": "An app running in the Mirsa Container wants to access your calendars.",
+          "NSCameraUsageDescription": "An app running in the Mirsa Container wants to use the camera.",
+          "NSContactsUsageDescription": "An app running in the Mirsa Container wants to access your contacts.",
+          "NSFaceIDUsageDescription": "An app running in the Mirsa Container wants to use Face ID.",
+          "NSLocalNetworkUsageDescription": "Mirsa pairs this iPhone with itself and can receive apps from a computer on the same Wi-Fi.",
+          "NSLocationWhenInUseUsageDescription": "An app running in the Mirsa Container wants to use your location.",
+          "NSMicrophoneUsageDescription": "Record and send voice messages to Mirsa, or allow a container app to use the microphone.",
+          "NSMotionUsageDescription": "An app running in the Mirsa Container wants to use motion data.",
+          "NSPhotoLibraryAddUsageDescription": "An app running in the Mirsa Container wants to save to your photo library.",
+          "NSPhotoLibraryUsageDescription": "Mirsa needs photo access to apply custom card skins and passcode themes.",
+          "NSSpeechRecognitionUsageDescription": "An app running in the Mirsa Container wants to use speech recognition."
+        }
+      },
+      "versions": [
+        {
+          "version": "2.9.6",
+          "buildVersion": "8.536.1",
+          "date": "2026-11-22T00:14:19Z",
+          "downloadURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/2.9.6/Mirsa.ipa",
+          "size": 30783306,
+          "minOSVersion": "18.0",
+          "localizedDescription": "فتح LocalDevVPN والعودة تلقائياً إلى مرسى مع إعادة محاولة العملية. إضافة مشاركة ملفات dylib وdeb الموجودة مسبقاً، وتحسين خلفيات الثيمات وإظهار آخر صف فوق شريط التنقل.\n\nOpen LocalDevVPN and return automatically to Mirsa, then retry the operation. Share existing dylib and deb files. Improved edge-to-edge theme backgrounds and bottom-row clearance above the tab bar.",
+          "sha256": "16324ea79d1f62027e180c9092f3ea3a8fa7b265d842f68b01cfe273254b1438"
+        }
+      ],
+      "version": "2.9.6",
+      "versionDate": "2026-11-22T00:14:19Z",
+      "downloadURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/2.9.6/Mirsa.ipa",
+      "size": 30783306,
+      "versionDescription": "فتح LocalDevVPN والعودة تلقائياً إلى مرسى مع إعادة محاولة العملية. إضافة مشاركة ملفات dylib وdeb الموجودة مسبقاً، وتحسين خلفيات الثيمات وإظهار آخر صف فوق شريط التنقل.\n\nOpen LocalDevVPN and return automatically to Mirsa, then retry the operation. Share existing dylib and deb files. Improved edge-to-edge theme backgrounds and bottom-row clearance above the tab bar."
+    }
+  ],
+  "news": []
+}
