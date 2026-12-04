@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "glass_enabled": true,
+  "style": "glass",
+  "tint_color": "#FFFFFF",
+  "opacity": 1,
+  "hide_caption_gradient": true,
+  "floating_capsule": true,
+  "hide_labels": true
+}
