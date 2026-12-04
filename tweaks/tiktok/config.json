@@ -6,5 +6,13 @@
   "opacity": 1,
   "hide_caption_gradient": true,
   "floating_capsule": true,
-  "hide_labels": true
+  "hide_labels": true,
+  "hide_top_shop": false,
+  "hide_top_live": false,
+  "capsule_height": 62,
+  "capsule_inset": 16,
+  "corner_radius": 31,
+  "kill_switches": {},
+  "notice_message": "",
+  "latest_dylib_version": "67.0.0"
 }
