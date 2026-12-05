@@ -10,8 +10,23 @@ FILES = (
 )
 
 COOLDOWN_SECONDS = 60
+MAX_PINNED_FILE_BYTES = 1024 * 1024
 
 MESSAGES = {
+    "verify": {
+        "ar": "فشل التحقق من ملفات المثبّت. ما شغّلت شي.",
+        "en": "Installer file verification failed. Nothing was run.",
+        "de": "Die Installationsdateien konnten nicht verifiziert werden. Nichts wurde ausgeführt.",
+        "kmr": "Piştrastkirina pelên sazkirinê têk çû. Ti tişt nehat xebitandin.",
+        "ckb": "پشتڕاستکردنەوەی پەڕگەکانی دامەزرێنەر سەرکەوتوو نەبوو. هیچ شتێک جێبەجێ نەکرا.",
+    },
+    "prepare": {
+        "ar": "ما قدرت نزّل أو جهّز المثبّت بأمان. جرّب الأمر بنفسك بعد شوي.",
+        "en": "The installer could not be downloaded or prepared safely. Run the command yourself again shortly.",
+        "de": "Der Installer konnte nicht sicher geladen oder vorbereitet werden. Führe den Befehl später selbst erneut aus.",
+        "kmr": "Sazker bi ewlehî nehat daxistin an amadekirin. Piştî demeke kurt fermanê xwe ji nû ve bimeşîne.",
+        "ckb": "نەتوانرا دامەزرێنەر بە سەلامەتی دابەزێنرێت یان ئامادە بکرێت. دوای کەمێک خۆت فەرمانەکە دووبارە جێبەجێ بکە.",
+    },
     "wait": {
         "ar": "استنى {seconds} ثانية قبل محاولة جديدة.",
         "en": "Wait {seconds} seconds before another attempt.",
@@ -78,13 +93,22 @@ def attempt_gate(docs, clock=time.time):
         info = root.stat()
         if not stat.S_ISDIR(info.st_mode) or info.st_uid != os.getuid() or info.st_mode & 0o077:
             raise ValueError("Unsafe state directory")
-        fd = os.open(root / "attempt.json", os.O_CREAT | os.O_RDWR | os.O_NOFOLLOW, 0o600)
+        created = True
+        try:
+            fd = os.open(root / "attempt.json", os.O_CREAT | os.O_EXCL | os.O_RDWR | os.O_NOFOLLOW, 0o600)
+        except FileExistsError:
+            created = False
+            fd = os.open(root / "attempt.json", os.O_RDWR | os.O_NOFOLLOW)
         try:
             fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
             raise SystemExit(message("busy")) from None
         last = checked_state(fd)
         now = clock()
+        if last is None and not created:
+            # Recover an interrupted first write without allowing an immediate retry.
+            save_start(fd, now)
+            last = now
         if last is not None:
             if last > now:
                 # Restart the cooldown once if the device clock moved backwards.
@@ -114,9 +138,10 @@ def attempt_gate(docs, clock=time.time):
 def launch():
     blobs = []
     for name, remote, sha in FILES:
-        data = urllib.request.urlopen(BASE + remote, timeout=60).read()
-        if hashlib.sha256(data).hexdigest() != sha:
-            sys.exit("Verification failed: " + name)
+        with urllib.request.urlopen(BASE + remote, timeout=60) as response:
+            data = response.read(MAX_PINNED_FILE_BYTES + 1)
+        if len(data) > MAX_PINNED_FILE_BYTES or hashlib.sha256(data).hexdigest() != sha:
+            sys.exit(message("verify"))
         blobs.append((name, data))
     for name, data in blobs:
         path = pathlib.Path(name)
@@ -139,7 +164,10 @@ def main():
         raise SystemExit(message("unsafe"))
     os.chdir(docs)
     with attempt_gate(docs):
-        launch()
+        try:
+            launch()
+        except (OSError, ValueError):
+            raise SystemExit(message("prepare")) from None
 
 
 if __name__ == "__main__":

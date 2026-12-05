@@ -68,6 +68,35 @@ with m.attempt_gate(pathlib.Path({str(self.docs)!r}),clock=lambda:1001):pass
             self.state.write_text(raw)
             with self.assertRaises(SystemExit): self.start(1100)
 
+    def test_interrupted_empty_state_waits_once(self):
+        self.start()
+        self.state.write_text('')
+        with self.assertRaises(SystemExit): self.start(1100)
+        self.start(1160)
+
+    def test_network_errors_are_safe_and_localized(self):
+        home=self.docs/'home';docs=home/'Documents';docs.mkdir(parents=True)
+        previous=os.getcwd()
+        try:
+            with mock.patch.object(launcher.pathlib.Path,'home',return_value=home), mock.patch.object(launcher,'launch',side_effect=OSError('PRIVATE-secret/path')),mock.patch.dict(os.environ,{'MIRSA_LANG':'ar'}):
+                with self.assertRaises(SystemExit) as caught:launcher.main()
+                self.assertNotIn('PRIVATE',str(caught.exception))
+                self.assertIn('بأمان',str(caught.exception))
+        finally: os.chdir(previous)
+
+    def test_download_read_is_bounded(self):
+        class Response:
+            def read(self,limit):
+                self.limit=limit
+                return b'x'*limit
+            def __enter__(self):return self
+            def __exit__(self,*args):pass
+        response=Response()
+        with mock.patch.object(launcher.urllib.request,'urlopen',return_value=response),mock.patch.object(launcher.runpy,'run_path') as run:
+            with self.assertRaises(SystemExit):launcher.launch()
+            self.assertEqual(response.limit,launcher.MAX_PINNED_FILE_BYTES+1)
+            run.assert_not_called()
+
     def test_private_permissions(self):
         self.start()
         self.assertEqual(self.state.stat().st_mode & 0o777,0o600)
@@ -102,7 +131,9 @@ with m.attempt_gate(pathlib.Path({str(self.docs)!r}),clock=lambda:1001):pass
 
     def test_hash_mismatch_never_executes_or_writes(self):
         class Response:
-            def read(self): return b'untrusted'
+            def read(self, limit): return b'untrusted'
+            def __enter__(self): return self
+            def __exit__(self,*args): pass
         with tempfile.TemporaryDirectory() as folder, mock.patch.object(launcher.urllib.request,'urlopen',return_value=Response()), mock.patch.object(launcher.runpy,'run_path') as run:
             previous=os.getcwd()
             try:
@@ -116,7 +147,9 @@ with m.attempt_gate(pathlib.Path({str(self.docs)!r}),clock=lambda:1001):pass
         import hashlib
         class Response:
             def __init__(self,data):self.data=data
-            def read(self):return self.data
+            def read(self,limit):return self.data[:limit]
+            def __enter__(self):return self
+            def __exit__(self,*args):pass
         valid=b'bootstrap'
         files=(('mirsa-terminal-bootstrap.py','bootstrap.py',hashlib.sha256(valid).hexdigest()),('mirsa-terminal-release.json','review-release.json','0'*64))
         with tempfile.TemporaryDirectory() as folder, mock.patch.object(launcher,'FILES',files), mock.patch.object(launcher.urllib.request,'urlopen',side_effect=[Response(valid),Response(b'wrong')]), mock.patch.object(launcher.runpy,'run_path') as run:
