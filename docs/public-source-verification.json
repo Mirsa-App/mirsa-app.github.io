@@ -1,21 +1,21 @@
 {
-  "checkedAt": "2026-12-01",
-  "releaseURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/tag/2.9.6",
+  "checkedAt": "2026-12-05T23:49:29.175571+00:00",
+  "releaseURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/tag/2.9.7",
   "draft": false,
   "prerelease": false,
-  "tag": "2.9.6",
+  "tag": "2.9.7",
   "ipa": {
-    "downloadURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/2.9.6/Mirsa.ipa",
-    "size": 30783306,
-    "sha256": "16324ea79d1f62027e180c9092f3ea3a8fa7b265d842f68b01cfe273254b1438",
-    "version": "2.9.6",
-    "buildVersion": "8.536.1",
+    "downloadURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/2.9.7/Mirsa.ipa",
+    "size": 34340774,
+    "sha256": "5ea2237f1e3ef72e754403fea68c018ed78821b897f47462db7a3e05b2f73ed0",
+    "version": "2.9.7",
+    "buildVersion": "8.544.2",
     "minOSVersion": "18.0"
   },
   "bundleIdentifier": "com.alaa.mirsa",
-  "sourceArchive": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/2.9.6/Mirsa-2.9.6-source.tar.gz",
-  "sourceSHA256": "c09d620f167139c97d31a8721b4b3ef0ad586bb165c5658cda83be76973182c0",
-  "sourceRevision": "3191476ccb9c3640c2286015bd3741f357e20a3f",
+  "sourceArchive": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/2.9.7/Mirsa-2.9.7-source.tar.gz",
+  "sourceSHA256": "1bca020812c3fa3d1b637e5154a717f71a90bd5dca8005ad1ddbc3d5ced13f6e",
+  "sourceRevision": "f213d221c34b95e66ed2bdc0194c76e5cd39377e",
   "entitlements": {
     "Payload/Mirsa.app/Mirsa": {
       "com.apple.security.application-groups": [
