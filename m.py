@@ -148,7 +148,7 @@ def launch():
         if path.is_symlink() or path.is_file():
             path.unlink()
         elif path.exists():
-            sys.exit("Refusing to replace non-file: " + name)
+            sys.exit(message("unsafe"))
         path.write_bytes(data)
     sys.argv = [
         "mirsa-terminal-bootstrap.py", "--release", "mirsa-terminal-release.json",
