@@ -58,13 +58,14 @@ SCHEMA = {
 def validate(ipa=None, setup_ipa=None):
     feed = json.loads((ROOT / "apps.json").read_text())
     assert [a["bundleIdentifier"] for a in feed["apps"]] == [
-        "com.alaa.mirsa", "com.alaa.mirsa.setup"
+        "com.alaa.mirsa", "com.alaa.mirsa.setup", "com.eifrig.blitzerdepro"
     ]
     # Mirsa uses the modern contract. Setup is intentionally an exact upstream
     # legacy entry, including its missing appPermissions and historical URLs.
     Draft202012Validator(SCHEMA, format_checker=FormatChecker()).validate(
         {**feed, "apps": [feed["apps"][0]]}
     )
+    Draft202012Validator(APP, format_checker=FormatChecker()).validate(feed["apps"][2])
     setup = feed["apps"][1]
     setup_schema = {**APP, "required": [k for k in APP["required"] if k != "appPermissions"]}
     Draft202012Validator(setup_schema, format_checker=FormatChecker()).validate(setup)

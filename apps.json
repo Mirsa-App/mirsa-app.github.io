@@ -217,6 +217,41 @@
         ]
       },
       "tintColor": "7C83FF"
+    },
+    {
+      "name": "بليتزر",
+      "bundleIdentifier": "com.eifrig.blitzerdepro",
+      "developerName": "Eifrig Media",
+      "subtitle": "تنبيهات الطريق والرادارات",
+      "localizedDescription": "بليتزر لتنبيهات الطريق والرادارات. نسخة الملف المرفوعة إلى مصدر مرسى، وتتطلب التوقيع قبل التثبيت.",
+      "iconURL": "https://github.com/Mirsa-App/mirsa-app.github.io/releases/download/blitzer-400.3.5-7680/Blitzer-icon.png",
+      "versions": [
+        {
+          "version": "400.3.5",
+          "buildVersion": "7680",
+          "date": "2026-12-07T13:34:05.071111Z",
+          "downloadURL": "https://github.com/Mirsa-App/mirsa-app.github.io/releases/download/blitzer-400.3.5-7680/Blitzer-3.5.ipa",
+          "size": 64043141,
+          "sha256": "6efd41372f0396ca4bd2ac473ca7f4963fdf6ba536449a0a8b0b1a1db6af93b9",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "version": "400.3.5",
+      "buildVersion": "7680",
+      "versionDate": "2026-12-07T13:34:05.071111Z",
+      "downloadURL": "https://github.com/Mirsa-App/mirsa-app.github.io/releases/download/blitzer-400.3.5-7680/Blitzer-3.5.ipa",
+      "size": 64043141,
+      "sha256": "6efd41372f0396ca4bd2ac473ca7f4963fdf6ba536449a0a8b0b1a1db6af93b9",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocationWhenInUseUsageDescription": "For the app to give alerts it needs your location.",
+          "NSPhotoLibraryUsageDescription": "The app needs photo access if you want to attach an image when contacting us.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "For the app to give alerts it needs your location.",
+          "NSLocationAlwaysUsageDescription": "For the app to give alerts it needs your location.",
+          "NSCameraUsageDescription": "The app needs camera access if you want to attach a camera image when contacting us."
+        }
+      }
     }
   ],
   "news": []
