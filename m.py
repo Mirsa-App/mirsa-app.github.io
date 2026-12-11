@@ -1,11 +1,13 @@
 # Mirsa a-Shell installer launcher. Pins the exact reviewed release; verifies SHA256 in memory before anything is written or run.
 import contextlib, fcntl, hashlib, json, math, os, pathlib, runpy, secrets, stat, sys, time, urllib.request
 
-COMMIT = "85c594a21c759eda16a8c3da1700e4f7483ba307"
+os.environ["MIRSA_LANG"] = "ar"
+
+COMMIT = "c027aed9ca662f2551421b5c9f138be5842fb4e6"
 BASE = "https://raw.githubusercontent.com/Alaaaya/Mirsa-iOS/" + COMMIT + "/ashell-port-installer/"
-RELEASE_SHA256 = "09c84755464276de4800024ebea4c61a4ce22b507e12f9ed43221a0c92c5b001"
+RELEASE_SHA256 = "5e2a753eb7a4f4a7c29ebc765e4270622f267024ceb0f640945167e5cf393cda"
 FILES = (
-    ("mirsa-terminal-bootstrap.py", "bootstrap.py", "2f9b63ee05f852cd1e627f649d9ef4d9959921eb82c28df96f9adbcc0032f120"),
+    ("mirsa-terminal-bootstrap.py", "bootstrap.py", "f81d28f9b33234474ccada66f827f63abc451937075bec558951419ea47859f9"),
     ("mirsa-terminal-release.json", "review-release.json", RELEASE_SHA256),
 )
 
