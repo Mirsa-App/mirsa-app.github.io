@@ -16,6 +16,7 @@ for (const lang of ["ar","en","de","kmr","ckb"]) {
   assert(html.includes(ctx.CI[lang]),lang);
   assert(html.includes(ctx.CT[lang]),lang);
   assert(!html.includes("undefined"),lang);
+  assert(ctx.D[lang].m[1].d.includes("Clash Mi"));
   assert.equal(ctx.P[lang][1][0][0],ctx.AI[lang]);
   assert.equal(ctx.P[lang][1][1][0],ctx.VN[lang]);
   assert.equal(ctx.P[lang][1].length,6);
