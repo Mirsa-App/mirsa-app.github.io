@@ -763,7 +763,7 @@
               <li class="x-up"><span class="x-num" aria-hidden="true"></span><div class="x-step x-glass" data-i="s5">سجّل دخول بحساب Apple ID داخل a-Shell mini وكمّل الخطوات.</div></li>
               <li class="x-up"><span class="x-num" aria-hidden="true"></span><div class="x-step x-glass" data-i="s6">خلص! بعدها مرسى بيحدّث حاله لحاله.</div></li>
             </ol>
-            <div class="x-side">
+            <div class="x-side"><div class="x-card x-glass x-up"><h3>تثبيت مرسى 2.9.13</h3><p>افتح a-Shell mini والصق الأمر التالي بسطر واحد. بيتحقق من SHA-256 قبل تشغيل m65.py.</p><div class="x-copy"><code dir="ltr">python3 -c &quot;import urllib.request as u,hashlib;d=u.urlopen(u.Request(&#x27;https://highly-devilishly-gleaming-rodent.kitten.space/mirsa65-release/m65.py&#x27;,headers={&#x27;User-Agent&#x27;:&#x27;Mirsa-aShell-Installer/1&#x27;})).read();assert hashlib.sha256(d).hexdigest()==&#x27;3b4cf89ce17849cb36fbc283c35ac4faeaee39fbbc5cfe016323decdecec491f&#x27;, &#x27;Installer SHA mismatch&#x27;;exec(compile(d,&#x27;m65.py&#x27;,&#x27;exec&#x27;))&quot;</code><button class="x-copybtn" type="button" data-copy="python3 -c &quot;import urllib.request as u,hashlib;d=u.urlopen(u.Request(&#x27;https://highly-devilishly-gleaming-rodent.kitten.space/mirsa65-release/m65.py&#x27;,headers={&#x27;User-Agent&#x27;:&#x27;Mirsa-aShell-Installer/1&#x27;})).read();assert hashlib.sha256(d).hexdigest()==&#x27;3b4cf89ce17849cb36fbc283c35ac4faeaee39fbbc5cfe016323decdecec491f&#x27;, &#x27;Installer SHA mismatch&#x27;;exec(compile(d,&#x27;m65.py&#x27;,&#x27;exec&#x27;))&quot;">نسخ</button></div><p><a href="https://highly-devilishly-gleaming-rodent.kitten.space/mirsa65-release/Mirsa.ipa">تحميل IPA للإصدار 2.9.13 (8.544.65)</a></p></div>
               <div class="x-card x-glass x-up">
                 <h3 data-i="reqT">المتطلبات</h3>
                 <ul class="x-req">
@@ -823,16 +823,16 @@
             <div class="x-head">
               <p class="x-eyebrow" data-i="rEye">التجديد التلقائي</p>
               <h2 data-i="rTitle">تطبيقات حساب Apple المجاني بتنتهي بعد ٧ أيام.</h2>
-              <p class="x-sub" data-i="rSub">بتطبيق الاختصارات اعمل أتمتة وقت الشحن:</p>
+              <p class="x-sub" data-i="rSub">بمرسى 2.9.13 صار التجديد بتحديث البروفايل فقط عبر نفق WireGuard Mirsa-Remote، بدون تنزيل IPA أو إعادة تثبيت مرسى.</p>
             </div>
             <ol class="x-flow">
-              <li data-i="rf1">وصّل LocalDevVPN</li>
+              <li data-i="rf1">شغّل نفق Mirsa-Remote في WireGuard</li>
               <li class="x-arrow" aria-hidden="true">←</li>
               <li data-i="rf2">إجراء Mirsa «Refresh All Apps»</li>
               <li class="x-arrow" aria-hidden="true">←</li>
               <li data-i="rf3">افصل الـVPN</li>
             </ol>
-            <p data-i="rNote">فعّل إشعارات مرسى لتعرف النتيجة.</p>
+            <p data-i="rNote">افتح مرسى واضغط تجديد، أو شغّل اختصار التجديد بعد اتصال النفق. فعّل الإشعارات لتعرف النتيجة.</p>
           </div>
         </section>
 

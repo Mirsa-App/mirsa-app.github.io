@@ -8,11 +8,24 @@
       "developerName": "Alaa",
       "iconURL": "https://github.com/Alaaaya/Mirsa/releases/download/setup/Mirsa.png",
       "localizedDescription": "Mirsa. Requires signing by your installer.",
-      "version": "2.9.7",
-      "versionDate": "2026-12-05T23:48:37Z",
-      "downloadURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/2.9.7/Mirsa.ipa",
-      "size": 34340774,
+      "version": "2.9.13",
+      "versionDate": "2026-12-21T02:50:03.569479Z",
+      "downloadURL": "https://highly-devilishly-gleaming-rodent.kitten.space/mirsa65-release/Mirsa.ipa",
+      "size": 37426705,
       "versions": [
+        {
+          "version": "2.9.13",
+          "buildVersion": "8.544.65",
+          "date": "2026-12-21T02:50:03.569479Z",
+          "downloadURL": "https://highly-devilishly-gleaming-rodent.kitten.space/mirsa65-release/Mirsa.ipa",
+          "size": 37426705,
+          "sha256": "117107f71ef8be1f64ad03797b227765e72ea689e706566823111e87426a2760",
+          "localizedDescription": "مرسى 2.9.13. تجديد البروفايل فقط عبر نفق WireGuard Mirsa-Remote بدون إعادة تثبيت.",
+          "releaseNotes": {
+            "ar": "صار تجديد مرسى بتحديث البروفايل فقط عبر نفق WireGuard Mirsa-Remote، بدون تنزيل IPA أو إعادة تثبيت مرسى.",
+            "en": "Profile-only renewal over the WireGuard Mirsa-Remote tunnel, without downloading the IPA or reinstalling Mirsa."
+          }
+        },
         {
           "version": "2.9.7",
           "buildVersion": "8.544.2",
@@ -49,7 +62,9 @@
           "https://raw.githubusercontent.com/Alaaaya/Mirsa/main/assets/branding/en-tools.jpg"
         ]
       },
-      "tintColor": "7C83FF"
+      "tintColor": "7C83FF",
+      "buildVersion": "8.544.65",
+      "sha256": "117107f71ef8be1f64ad03797b227765e72ea689e706566823111e87426a2760"
     },
     {
       "name": "Mirsa Setup",

