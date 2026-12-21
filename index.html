@@ -756,8 +756,8 @@
           </div>
           <div class="x-install">
             <ol class="x-steps">
-              <li class="x-up"><span class="x-num" aria-hidden="true"></span><div class="x-step x-glass" data-i="s1">حمّل a-Shell mini وLocalDevVPN من App Store (iOS 27 فقط).</div></li>
-              <li class="x-up"><span class="x-num" aria-hidden="true"></span><div class="x-step x-glass" data-i="s2">شغّل LocalDevVPN وخليك على الواي فاي.</div></li>
+              <li class="x-up"><span class="x-num" aria-hidden="true"></span><div class="x-step x-glass" data-i="s1">حمّل a-Shell mini، ومعه LocalDevVPN أو Clash Mi بإعداد مرسى من App Store (iOS 27 فقط).</div></li>
+              <li class="x-up"><span class="x-num" aria-hidden="true"></span><div class="x-step x-glass" data-i="s2">شغّل LocalDevVPN أو Clash Mi بإعداد مرسى وخليك على الواي فاي.</div></li>
               <li class="x-up"><span class="x-num" aria-hidden="true"></span><div class="x-step x-glass" data-i="s3">انسخ أمر التثبيت من نافذة «تثبيت مرسى»، الصقه بـ a-Shell mini واضغط Enter.</div></li>
               <li class="x-up"><span class="x-num" aria-hidden="true"></span><div class="x-step x-glass" data-i="s4">لما يطلب الاقتران: الإعدادات › الخصوصية والأمان › وضع المطوّر، ووافق على «Pair with Mirsa».</div></li>
               <li class="x-up"><span class="x-num" aria-hidden="true"></span><div class="x-step x-glass" data-i="s5">سجّل دخول بحساب Apple ID داخل a-Shell mini وكمّل الخطوات.</div></li>
@@ -780,6 +780,29 @@
                 <div class="x-copy"><code>https://mirsa-source.mooo.com/source.json</code><button class="x-copybtn" type="button" data-copy="https://mirsa-source.mooo.com/source.json">نسخ</button></div>
               </div>
             </div>
+          </div>
+        </section>
+
+        <section class="x-sec" id="loopback-vpn" aria-labelledby="loopback-vpn-title">
+          <div class="x-card x-glass x-up" style="padding: clamp(24px, 5vw, 40px); gap: 18px">
+            <div class="x-head">
+              <p class="x-eyebrow">VPN على جهازك</p>
+              <h2 id="loopback-vpn-title">Clash Mi أو LocalDevVPN</h2>
+              <p class="x-sub">فيك تستخدم Clash Mi المجاني كبديل لـLocalDevVPN مع إعداد مرسى المحلي. اختار واحد فقط وشغّله قبل التثبيت أو التوقيع أو التجديد.</p>
+            </div>
+            <div class="x-actions">
+              <a class="x-btn" href="https://apps.apple.com/us/app/clash-mi/id6744321968" target="_blank" rel="noopener">تحميل Clash Mi من App Store</a>
+              <a class="x-btn x-btn--main" href="clashmi://install-config?url=https%3A%2F%2Fmirsa-app.mooo.com%2Floopback.yaml&amp;name=Mirsa&amp;overwrite=false">إضافة إعداد مرسى إلى Clash Mi</a>
+              <a class="x-btn" href="https://apps.apple.com/us/app/localdevvpn/id6755608044" target="_blank" rel="noopener">استخدام LocalDevVPN</a>
+            </div>
+            <ol class="x-req">
+              <li>ثبّت Clash Mi من App Store وافتحه مرة.</li>
+              <li>ارجع لهون واضغط «إضافة إعداد مرسى إلى Clash Mi»، ووافق على استيراد إعداد Mirsa.</li>
+              <li>اختار إعداد Mirsa وشغّل الاتصال داخل Clash Mi، ووافق على إضافة VPN إذا طلب النظام.</li>
+              <li>افتح مرسى وكمّل التوقيع أو التجديد. للتثبيت الأول، كمّل أمر a-Shell الموجود فوق وخليك على الواي فاي.</li>
+            </ol>
+            <p>إذا بتستخدم LocalDevVPN، شغّله مباشرة بدون استيراد ملف. لا تشغّل التطبيقين سوا. إذا أتمتة الاختصارات عندك بتشغّل LocalDevVPN، بتضل تستخدمه؛ خيار Clash Mi هون للتشغيل اليدوي.</p>
+            <p><a href="loopback.yaml">تنزيل ملف إعداد مرسى</a>. هالإعداد محلي للـloopback على 10.7.0.1، بدون حساب أو خادم VPN خاص. الاتصال مباشر (DIRECT)، ومو خدمة لإخفاء عنوان الإنترنت.</p>
           </div>
         </section>
 
@@ -823,10 +846,10 @@
             <div class="x-head">
               <p class="x-eyebrow" data-i="rEye">التجديد التلقائي</p>
               <h2 data-i="rTitle">تطبيقات حساب Apple المجاني بتنتهي بعد ٧ أيام.</h2>
-              <p class="x-sub" data-i="rSub">بمرسى 2.9.13 صار التجديد بتحديث البروفايل فقط، بدون تنزيل IPA أو إعادة تثبيت مرسى. للتجديد شغّل LocalDevVPN على جهازك.</p>
+              <p class="x-sub" data-i="rSub">بمرسى 2.9.13 صار التجديد بتحديث البروفايل فقط، بدون تنزيل IPA أو إعادة تثبيت مرسى. للتجديد شغّل LocalDevVPN أو Clash Mi بإعداد مرسى على جهازك.</p>
             </div>
             <ol class="x-flow">
-              <li data-i="rf1">شغّل LocalDevVPN على جهازك</li>
+              <li data-i="rf1">شغّل LocalDevVPN أو Clash Mi بإعداد مرسى</li>
               <li class="x-arrow" aria-hidden="true">←</li>
               <li data-i="rf2">إجراء Mirsa «Refresh All Apps»</li>
               <li class="x-arrow" aria-hidden="true">←</li>

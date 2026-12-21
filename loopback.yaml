@@ -1,0 +1,42 @@
+# Mirsa local loopback profile. No remote proxy or account is required.
+mode: rule
+ipv6: false
+proxies:
+  - name: Mirsa Direct
+    type: direct
+proxy-groups:
+  - name: Mirsa
+    type: select
+    proxies:
+      - Mirsa Direct
+rules:
+  - MATCH,DIRECT
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: redir-host
+  nameserver:
+    - 1.1.1.1
+    - 9.9.9.9
+tun:
+  enable: true
+  stack: gvisor
+  mtu: 1280
+  auto-route: true
+  dns-hijack:
+    - any:53
+  loopback-address:
+    - 10.7.0.1
+  route-address:
+    - 10.7.0.0/16
+    - 172.19.0.0/16
+    - fdfe:dcbe:9876::/126
+  route-exclude-address:
+    - 0.0.0.0/0
+  inet4-route-address:
+    - 10.7.0.0/16
+    - 172.19.0.0/16
+  inet6-route-address:
+    - fdfe:dcbe:9876::/126
+  inet4-route-exclude-address:
+    - 0.0.0.0/0
