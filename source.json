@@ -7,12 +7,26 @@
       "bundleIdentifier": "com.alaa.mirsa",
       "developerName": "Alaa",
       "iconURL": "https://github.com/Alaaaya/Mirsa/releases/download/setup/Mirsa.png",
-      "localizedDescription": "Mirsa. Requires signing by your installer.",
-      "version": "2.9.13",
-      "versionDate": "2026-12-21T02:50:03.569479Z",
-      "downloadURL": "https://highly-devilishly-gleaming-rodent.kitten.space/mirsa65-release/Mirsa.ipa",
-      "size": 37426705,
+      "localizedDescription": "مرسى 2.9.16 (8.544.69). تم التحقق من البناء وسلامة ملف IPA وهوية التطبيق والإضافة فقط. الواجهة غير متحققة بعد، وقبول المالك على جهازه ما زال معلّقاً. JIT غير متاح. إعداد التجديد العام يستخدم LocalDevVPN على جهاز كل مستخدم وبحسابه الخاص. لم يُتحقق من التثبيت أو التجديد على جهاز فعلي لهذا الإصدار.\n\nMirsa 2.9.16 (8.544.69). Build, IPA integrity and app/extension identity verified only. UI UNVERIFIED; owner device acceptance pending. JIT unavailable. Public renewal setup uses LocalDevVPN on each user’s own device and account. Device installation and renewal have not been verified for this release.",
+      "version": "2.9.16",
+      "versionDate": "2026-12-24T19:30:49.908937Z",
+      "downloadURL": "https://unwittingly-beggarly-national-silkworm.kitten.space/mirsa69/m69-61633da037a7fca7b3993123a1b1dd57/m69.ipa",
+      "size": 38407599,
       "versions": [
+        {
+          "version": "2.9.16",
+          "buildVersion": "8.544.69",
+          "date": "2026-12-24T19:30:49.908937Z",
+          "downloadURL": "https://unwittingly-beggarly-national-silkworm.kitten.space/mirsa69/m69-61633da037a7fca7b3993123a1b1dd57/m69.ipa",
+          "size": 38407599,
+          "sha256": "b4c24a201f232267b840cfc906c278e75971d90e7a7faa94c498ce2c881848fc",
+          "minOSVersion": "18.0",
+          "localizedDescription": "مرسى 2.9.16 (8.544.69). تم التحقق من البناء وسلامة ملف IPA وهوية التطبيق والإضافة فقط. الواجهة غير متحققة بعد، وقبول المالك على جهازه ما زال معلّقاً. JIT غير متاح. إعداد التجديد العام يستخدم LocalDevVPN على جهاز كل مستخدم وبحسابه الخاص. لم يُتحقق من التثبيت أو التجديد على جهاز فعلي لهذا الإصدار.\n\nMirsa 2.9.16 (8.544.69). Build, IPA integrity and app/extension identity verified only. UI UNVERIFIED; owner device acceptance pending. JIT unavailable. Public renewal setup uses LocalDevVPN on each user’s own device and account. Device installation and renewal have not been verified for this release.",
+          "releaseNotes": {
+            "ar": "مرسى 2.9.16 (8.544.69). تم التحقق من البناء وسلامة ملف IPA وهوية التطبيق والإضافة فقط. الواجهة غير متحققة بعد، وقبول المالك على جهازه ما زال معلّقاً. JIT غير متاح. إعداد التجديد العام يستخدم LocalDevVPN على جهاز كل مستخدم وبحسابه الخاص. لم يُتحقق من التثبيت أو التجديد على جهاز فعلي لهذا الإصدار.",
+            "en": "Mirsa 2.9.16 (8.544.69). Build, IPA integrity and app/extension identity verified only. UI UNVERIFIED; owner device acceptance pending. JIT unavailable. Public renewal setup uses LocalDevVPN on each user’s own device and account. Device installation and renewal have not been verified for this release."
+          }
+        },
         {
           "version": "2.9.13",
           "buildVersion": "8.544.65",
@@ -96,8 +110,8 @@
           "sourceSHA256": "c09d620f167139c97d31a8721b4b3ef0ad586bb165c5658cda83be76973182c0"
         }
       ],
-      "sourceURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/2.9.7/Mirsa-2.9.7-source.tar.gz",
-      "sourceSHA256": "1bca020812c3fa3d1b637e5154a717f71a90bd5dca8005ad1ddbc3d5ced13f6e",
+      "sourceURL": "https://github.com/Alaaaya/Mirsa-iOS/archive/d5b32583f5c83556e869d51871bfdf63f37dfa7e.zip",
+      "sourceSHA256": "1796a03d7221d7c2295862f579010cd4637d8ebee211a15aafc6e69310cb69ba",
       "license": "GPL-3.0",
       "screenshotURLs": [
         "https://raw.githubusercontent.com/Alaaaya/Mirsa/main/assets/branding/ar-home.jpg",
@@ -114,8 +128,8 @@
         ]
       },
       "tintColor": "7C83FF",
-      "buildVersion": "8.544.65",
-      "sha256": "117107f71ef8be1f64ad03797b227765e72ea689e706566823111e87426a2760"
+      "buildVersion": "8.544.69",
+      "sha256": "b4c24a201f232267b840cfc906c278e75971d90e7a7faa94c498ce2c881848fc"
     },
     {
       "name": "Mirsa Setup",
