@@ -22,4 +22,4 @@ for (const lang of ["ar","en","de","kmr","ckb"]) {
   assert.equal(ctx.P[lang][1].length,6);
   console.log(lang + " third card, import link, translated copy and 7-step flow PASS");
 }
-assert(source.includes("3b4cf89ce17849cb36fbc283c35ac4faeaee39fbbc5cfe016323decdecec491f"));
+assert(source.includes("3e09291b4534ac481c2ab8bbb75800984bbeac14b3ce901946bb5eb4a2cde12c"));
