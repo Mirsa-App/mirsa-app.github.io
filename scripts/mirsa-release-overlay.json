@@ -1,19 +1,35 @@
 {
   "bundleIdentifier": "com.alaa.mirsa",
   "version": {
-    "version": "3.3",
-    "buildVersion": "8.544.70",
-    "date": "2026-12-25T17:52:00Z",
-    "downloadURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/3.3/Mirsa.ipa",
-    "size": 38510841,
-    "sha256": "22b9b3687fa7e23802dae955eb0458438b20a9df0ddef60a64e43e7423d522bf",
+    "version": "3.3.1",
+    "buildVersion": "8.544.71",
+    "date": "2026-12-25",
+    "downloadURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/3.3.1/Mirsa.ipa",
+    "size": 38508094,
+    "sha256": "b5cd4b1ac9317959be9b85387f41d42b1638a60eaf19a77e608da62e3861ed42",
     "minOSVersion": "18.0",
-    "localizedDescription": "مرسى 3.3 (8.544.70): ثيمات Hark الجديدة، ودمج فروع Google: ‏X-Ray و‏MCP والوصفات (Recipes) وشاشة رئيسية جديدة والثيم الحيوي (Vibrant) والتدقيقات (Audits).\n\nMirsa 3.3 (8.544.70): new Hark themes, plus the merged Google branches: X-Ray, MCP, Recipes, a new home screen, the vibrant theme, and audits.",
+    "localizedDescription": "مرسى 3.3.1 (8.544.71): إصلاح التحديث من داخل التطبيق فوق مرسى المثبّت عبر a-Shell لما يكون سجل إضافة Live Activity ناقص، مع فحوص صارمة للتطبيق الأساسي (الفريق وسلسلة المفاتيح ومجموعات التطبيقات).\n\nMirsa 3.3.1 (8.544.71): fixes the in-app update over an a-Shell-installed Mirsa whose Live Activity extension record is missing, with strict parent checks (team, keychain, app groups).",
     "releaseNotes": {
-      "ar": "مرسى 3.3 (8.544.70): ثيمات Hark الجديدة، ودمج فروع Google: ‏X-Ray و‏MCP والوصفات (Recipes) وشاشة رئيسية جديدة والثيم الحيوي (Vibrant) والتدقيقات (Audits).",
-      "en": "Mirsa 3.3 (8.544.70): new Hark themes, plus the merged Google branches: X-Ray, MCP, Recipes, a new home screen, the vibrant theme, and audits."
+      "ar": "مرسى 3.3.1 (8.544.71): إصلاح التحديث من داخل التطبيق فوق مرسى المثبّت عبر a-Shell لما يكون سجل إضافة Live Activity ناقص، مع فحوص صارمة للتطبيق الأساسي (الفريق وسلسلة المفاتيح ومجموعات التطبيقات).",
+      "en": "Mirsa 3.3.1 (8.544.71): fixes the in-app update over an a-Shell-installed Mirsa whose Live Activity extension record is missing, with strict parent checks (team, keychain, app groups)."
     }
   },
-  "sourceURL": "https://github.com/Alaaaya/Mirsa-iOS/archive/ff9216aa5369fb479abfe55f130ef0c1ff016ed7.zip",
-  "sourceSHA256": "1e2790fdef2a007dfbd38d5c358c1a9fb1103e5a6f4f2548bb73c6d5e89075b7"
+  "olderVersions": [
+    {
+      "version": "3.3",
+      "buildVersion": "8.544.70",
+      "date": "2026-12-25T17:52:00Z",
+      "downloadURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/3.3/Mirsa.ipa",
+      "size": 38510841,
+      "sha256": "22b9b3687fa7e23802dae955eb0458438b20a9df0ddef60a64e43e7423d522bf",
+      "minOSVersion": "18.0",
+      "localizedDescription": "مرسى 3.3 (8.544.70): ثيمات Hark الجديدة، ودمج فروع Google: ‏X-Ray و‏MCP والوصفات (Recipes) وشاشة رئيسية جديدة والثيم الحيوي (Vibrant) والتدقيقات (Audits).\n\nMirsa 3.3 (8.544.70): new Hark themes, plus the merged Google branches: X-Ray, MCP, Recipes, a new home screen, the vibrant theme, and audits.",
+      "releaseNotes": {
+        "ar": "مرسى 3.3 (8.544.70): ثيمات Hark الجديدة، ودمج فروع Google: ‏X-Ray و‏MCP والوصفات (Recipes) وشاشة رئيسية جديدة والثيم الحيوي (Vibrant) والتدقيقات (Audits).",
+        "en": "Mirsa 3.3 (8.544.70): new Hark themes, plus the merged Google branches: X-Ray, MCP, Recipes, a new home screen, the vibrant theme, and audits."
+      }
+    }
+  ],
+  "sourceURL": "https://github.com/Alaaaya/Mirsa-iOS/archive/5df5234b711d758a6a5a5932c00f993ce8ee69f7.zip",
+  "sourceSHA256": "872e75415f145c2e886b5feed3ed06281f7e380bc391a2b1bac7341c740bad0d"
 }

@@ -19,7 +19,12 @@ def apply_overlay(feed, overlay):
         newest = versions[0].get("buildVersion") if versions else None
         if newest is not None and _key(newest) >= _key(entry["buildVersion"]):
             return result  # upstream already has this build or newer
-        app["versions"] = [copy.deepcopy(entry)] + [v for v in versions if v.get("buildVersion") != entry["buildVersion"]]
+        # Repository-owned older releases (newer than upstream) stay listed below the newest one.
+        newest_key = _key(newest) if newest is not None else ()
+        older = [copy.deepcopy(v) for v in overlay.get("olderVersions", [])
+                 if _key(v["buildVersion"]) > newest_key and _key(v["buildVersion"]) < _key(entry["buildVersion"])]
+        owned = {entry["buildVersion"]} | {v["buildVersion"] for v in older}
+        app["versions"] = [copy.deepcopy(entry)] + older + [v for v in versions if v.get("buildVersion") not in owned]
         app["version"] = entry["version"]
         app["versionDate"] = entry["date"]
         app["downloadURL"] = entry["downloadURL"]
