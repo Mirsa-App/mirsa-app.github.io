@@ -3,7 +3,7 @@ import contextlib, re, fcntl, hashlib, json, math, os, pathlib, runpy, secrets, 
 
 os.environ["MIRSA_LANG"] = "ar"
 
-BINDING = {'attempt_id': 'mirsa331-8.544.71', 'release_sha256': 'e32c5873b29f46cce9ef8cd3687c56324eeefebcf6d5b1f6c5b041c14894c9a9', 'files': [{'name': 'm69-bootstrap.py', 'url': 'https://mirsa-app.github.io/mirsa331/m69-bootstrap.py', 'sha256': 'de63150dae0ece0663c23a1d70c9c5cd1f4bf77d65aabb8b7306b5656e68df97', 'size': 84880}, {'name': 'm69-release.json', 'url': 'https://mirsa-app.github.io/mirsa331/m69-release.json', 'sha256': 'e32c5873b29f46cce9ef8cd3687c56324eeefebcf6d5b1f6c5b041c14894c9a9', 'size': 1871}]} # authenticated69 generation required
+BINDING = {'attempt_id': 'm69-mirsa331-38b7e1e4dc7b22291ae24516', 'release_sha256': 'f038adc5f55e53322386f97c15fe185608e20dc436c51d309aadfaf7eb614c64', 'files': [{'name': 'm69-bootstrap.py', 'url': 'https://mirsa-app.github.io/mirsa331/m69-bootstrap.py', 'sha256': '4c6be501cc0e7233ac79472498a42ff89e1865bfb462ea791a0804ba182a4de0', 'size': 84920}, {'name': 'm69-release.json', 'url': 'https://mirsa-app.github.io/mirsa331/m69-release.json', 'sha256': 'f038adc5f55e53322386f97c15fe185608e20dc436c51d309aadfaf7eb614c64', 'size': 1891}]} # authenticated69 generation required
 
 COOLDOWN_SECONDS = 60
 MAX_PINNED_FILE_BYTES = 1024 * 1024

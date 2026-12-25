@@ -1,6 +1,6 @@
 """Generated offline .69 entry candidate. Independent review required."""
 import hashlib,re,time,urllib.request
-BINDING={'url': 'https://mirsa-app.github.io/mirsa331/m69-launcher.py', 'sha256': '3f2123da95a453476c52d5074339bd26145938b9b44d72bcbd463efc5f1b51c5', 'size': 7325}
+BINDING={'url': 'https://mirsa-app.github.io/mirsa331/m69-launcher.py', 'sha256': '0a0ee6139851fdb1994aad45fbcf2f039eb504207d5b75858757031dc380070f', 'size': 7345}
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
