@@ -18,6 +18,11 @@ with urllib.request.urlopen(branding_request, timeout=60) as response:
     branding = json.load(response)
 from source_branding import apply_branding
 feed = apply_branding(feed, branding)
+# Repository-owned newer Mirsa release (published on GitHub Releases) wins until upstream catches up.
+overlay_path = pathlib.Path(__file__).with_name("mirsa-release-overlay.json")
+if overlay_path.exists():
+    from mirsa_overlay import apply_overlay
+    feed = apply_overlay(feed, json.loads(overlay_path.read_text()))
 data = (json.dumps(feed, ensure_ascii=False, indent=2) + "\n").encode()
 pathlib.Path("source.json").write_bytes(data)
 print("Mirrored", len(data), "bytes; apps:", [app["name"] for app in feed["apps"]])
