@@ -94,5 +94,20 @@
       "scripts/mirsa-release-overlay.json",
       "Alaaaya/Mirsa PR #1"
     ]
+  },
+  "followup": {
+    "authorization": "Alaa directed fixing the historical multi-version validator, rerunning checks, merging website PR #1 and verifying the live manifest. Device update testing belongs to Alaa and is not a publication blocker.",
+    "catalogRepair": "Unique exact original historical provenance match, no removed integrity fields; legacy aliases and --ipa remain bound to latest; duplicate identities rejected; ISO date or timestamp supported with required format dependencies. Current release also exactly pinned to the committed overlay.",
+    "pythonTests": 51,
+    "catalogRegressionMethods": 19,
+    "allPythonResult": "PASS",
+    "catalogByteVerification": "PASS with full downloaded catalog-current Mirsa 3.3.1 and Setup 2.5 IPAs; size, digest, plist and privacy checks retained.",
+    "newUpdateByteVerification": "PASS, complete 3.6.1 IPA, GitHub digest/size, ZIP CRC, bundle and build.",
+    "nodeCommandExact": "PASS",
+    "nodeWizardVPN": "PASS, five languages",
+    "compile": "PASS",
+    "diffCheck": "PASS",
+    "deviceTest": "Not performed here; owner responsibility, not a publication prerequisite.",
+    "publicationStatus": "Checks passed, awaiting merge and live readback at this recording."
   }
 }
