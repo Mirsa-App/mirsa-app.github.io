@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "version": "3.3.1",
-  "build": "8.544.71",
-  "ipa_url": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/3.3.1/Mirsa.ipa",
-  "sha256": "b5cd4b1ac9317959be9b85387f41d42b1638a60eaf19a77e608da62e3861ed42",
-  "size": 38508094,
+  "version": "3.6.1",
+  "build": "8.544.73",
+  "ipa_url": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/3.6.1/Mirsa.ipa",
+  "sha256": "e603fb08383f17d8fbfd9edc284df0e69f7785b26134239ef32cb4d630ec89f4",
+  "size": 39589837,
   "notes": {
-    "ar": "مرسى 3.3.1 (8.544.71): إصلاح التحديث من داخل التطبيق فوق مرسى المثبّت عبر a-Shell لما يكون سجل إضافة Live Activity ناقص، مع فحوص صارمة للتطبيق الأساسي (الفريق وسلسلة المفاتيح ومجموعات التطبيقات).",
-    "en": "Mirsa 3.3.1 (8.544.71): fixes the in-app update over an a-Shell-installed Mirsa whose Live Activity extension record is missing, with strict parent checks (team, keychain, app groups)."
+    "ar": "مرسى 3.6.1: ثلاثة ثيمات فاتحة لمرسى AI، وصلاحيات المالك متحققة من السيرفر مع قفل Face ID إضافي. الرقم داخل IPA هو 3.6 والبناء 8.544.73. ملف الإصدار غير موقّع للتثبيت المباشر ويحتاج توقيع المستخدم. نجاح التحديث من داخل التطبيق على جهاز فعلي لم يُتحقق منه بعد.",
+    "en": "Mirsa 3.6.1: three light themes for Mirsa AI, server-verified owner controls and an additional Face ID lock. The IPA internal version is 3.6, build 8.544.73. The release asset is unsigned for direct installation and requires user signing. An in-app update on a physical device has not yet been verified."
   },
   "bundle_id": "com.alaa.mirsa"
 }

@@ -20,7 +20,10 @@ VERSION = {
     "required": ["version", "buildVersion", "date", "downloadURL", "size"],
     "properties": {
         "version": TEXT, "buildVersion": TEXT,
-        "date": {"type": "string", "format": "date-time"},
+        # The source contract permits an ISO date with or without a time.
+        "date": {"type": "string", "anyOf": [
+            {"format": "date"}, {"format": "date-time"}
+        ]},
         "downloadURL": URI,
         "size": {"type": "integer", "minimum": 1},
         "minOSVersion": TEXT,
@@ -56,19 +59,23 @@ SCHEMA = {
 
 
 def validate(ipa=None, setup_ipa=None):
+    checker = FormatChecker()
+    if not {"date", "date-time", "uri"}.issubset(checker.checkers):
+        raise RuntimeError("Install scripts/requirements-validation.txt; "
+                           "JSON Schema format checks must not silently be skipped")
     feed = json.loads((ROOT / "apps.json").read_text())
     assert [a["bundleIdentifier"] for a in feed["apps"]] == [
         "com.alaa.mirsa", "com.alaa.mirsa.setup", "com.eifrig.blitzerdepro"
     ]
     # Mirsa uses the modern contract. Setup is intentionally an exact upstream
     # legacy entry, including its missing appPermissions and historical URLs.
-    Draft202012Validator(SCHEMA, format_checker=FormatChecker()).validate(
+    Draft202012Validator(SCHEMA, format_checker=checker).validate(
         {**feed, "apps": [feed["apps"][0]]}
     )
-    Draft202012Validator(APP, format_checker=FormatChecker()).validate(feed["apps"][2])
+    Draft202012Validator(APP, format_checker=checker).validate(feed["apps"][2])
     setup = feed["apps"][1]
     setup_schema = {**APP, "required": [k for k in APP["required"] if k != "appPermissions"]}
-    Draft202012Validator(setup_schema, format_checker=FormatChecker()).validate(setup)
+    Draft202012Validator(setup_schema, format_checker=checker).validate(setup)
     setup_proof = json.loads((ROOT / "docs/setup-source-verification.json").read_text())
     canonical = json.dumps(setup, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
     assert hashlib.sha256(canonical).hexdigest() == setup_proof["entrySHA256"]
@@ -91,9 +98,20 @@ def validate(ipa=None, setup_ipa=None):
     assert app["bundleIdentifier"] == proof["bundleIdentifier"] == "com.alaa.mirsa"
     assert app["iconURL"] == "https://github.com/Alaaaya/Mirsa/releases/download/setup/Mirsa.png"
     assert feed["sourceURL"] == "https://Mirsa-App.github.io/apps.json"
-    assert len(app["versions"]) == 1
-    version = app["versions"][0]
-    assert all(version[k] == v for k, v in proof["ipa"].items())
+    # The original proof pins a specific historical release, not necessarily
+    # versions[0]. Keep every pinned field mandatory and require a unique match.
+    versions = app["versions"]
+    identities = [(v["version"], v["buildVersion"]) for v in versions]
+    assert len(set(identities)) == len(identities), "Duplicate version/build"
+    pinned = [v for v in versions if all(
+        v.get(k) == value for k, value in proof["ipa"].items()
+    )]
+    assert len(pinned) == 1, "Missing, changed or duplicated pinned release"
+    # Legacy aliases and --ipa still describe the first (current) release.
+    version = versions[0]
+    overlay = json.loads((ROOT / "scripts/mirsa-release-overlay.json").read_text())
+    assert overlay["bundleIdentifier"] == app["bundleIdentifier"]
+    assert version == overlay["version"], "Current release differs from pinned overlay"
     assert sorted(app["appPermissions"]["privacy"]) == proof["privacyKeys"]
     declared = set(app["appPermissions"]["entitlements"])
     extracted = {k for ent in proof["entitlements"].values() for k in ent}

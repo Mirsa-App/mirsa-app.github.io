@@ -40,8 +40,9 @@ References checked
 
 ## Validation
 
-Install jsonschema into an isolated environment, then run
+Install the validator with its required format-checking dependencies into an isolated environment, then run
 ```sh
+python3 -m pip install -r scripts/requirements-validation.txt
 python3 scripts/validate-public-source.py --ipa /path/to/public/Mirsa.ipa
 ```
 
@@ -64,3 +65,25 @@ Downloaded public Setup 2.5 is 28,306,264 bytes; SHA256 875a5838a759407065451a55
 Upstream limitations are preserved, not silently repaired. Setup has no appPermissions object, so modern AltStore Classic installation is not certified. Its old version entries reuse the current mutable IPA URL and their historical size/version declarations do not match today's bytes. Only latest Setup 2.5 is live-byte verified. No device installation test.
 
 Run the validator with --ipa /path/to/Mirsa.ipa --setup-ipa /path/to/Mirsa-Setup.ipa to verify both downloaded packages. Earlier Mirsa-only approval/pinning notes above describe the initial publication; this approved addition supersedes that one-app scope.
+
+
+## Multi-version validator repair, 2026-12-29
+
+The original provenance file pins Mirsa 2.9.7. The catalog now retains five
+Mirsa releases, newest first. The validator checks every entry against the
+schema, requires exactly one unchanged match for every original provenance
+field, and rejects duplicate version/build identities. It does not silently
+repin provenance to the newest release. The current release must also exactly match the committed release overlay.
+Legacy aliases and optional --ipa byte,
+plist, and privacy checks still target the first (current) release. Setup's exact
+canonical hash, byte checks and all other existing constraints remain intact.
+
+Dates accept the documented ISO date or timestamp forms. The validator fails
+closed when jsonschema's date/time/URI format dependencies are missing, rather
+than silently skipping those checks. Reference checked on 2026-12-29,
+https://faq.altstore.io/developers/make-a-source .
+
+Run all offline tests with python3 -m unittest discover -s scripts -p 'test_*.py'.
+The manifest update is separate from the public catalog and overlay, which stay
+unchanged. Alaa authorized merging and publishing after these checks and owns
+the physical-device update test; that test is not a publication prerequisite.
