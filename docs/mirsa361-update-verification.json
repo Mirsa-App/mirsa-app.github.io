@@ -1,0 +1,98 @@
+{
+  "checkedAt": "2026-12-29T22:03:01.229978+00:00",
+  "scope": "Candidate manifest only. No IPA modification, device installation, feed promotion or publication.",
+  "websiteRepository": "Mirsa-App/mirsa-app.github.io",
+  "websiteBaseCommit": "b49cdb6401aad0f24570aab07916f80ddfd3801a",
+  "branch": "kat/verify-mirsa361-update-dec29",
+  "releaseRepository": "Alaaaya/Mirsa-iOS",
+  "notReleaseRepository": "Alaaaya/Mirsa has only the setup release; its source-sync fix is separate PR #1.",
+  "releaseTag": "3.6.1",
+  "releaseSourceCommit": "e7f44d91bdc5641dd13702a163d3cb5d0bd7431c",
+  "releaseAssetId": 948326233,
+  "asset": {
+    "metadata_and_download_verified": true,
+    "release_version": "3.6.1",
+    "ipa_version": "3.6",
+    "build": "8.544.73",
+    "sha256": "e603fb08383f17d8fbfd9edc284df0e69f7785b26134239ef32cb4d630ec89f4",
+    "size": 39589837,
+    "ipa_url": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/3.6.1/Mirsa.ipa",
+    "marketing_version_matches": false,
+    "device_update_tested": false,
+    "signature_validated": false,
+    "publication_ready": false
+  },
+  "coomaNotes": {
+    "sourceMessage": 110,
+    "internalVersion": {
+      "confirmed": "The downloaded Info.plist says 3.6, build 8.544.73, rather than marketing tag 3.6.1.",
+      "loopAssessment": "Source review finds build-first comparison in both tag 3.3.1 and commit e7f44d9. Equal builds return same before comparing marketing versions, so the marketing discrepancy alone does not create a repeated-update loop in these source paths.",
+      "sameBuildLimitation": "An installation already at 8.544.73 is not offered this patch, regardless of its marketing label. A distinct higher build is needed to offer changed bytes to same-build installations.",
+      "swiftRuntimeTestsExecuted": false,
+      "sourceFiles": [
+        {
+          "path": "AppsExtras.swift",
+          "sha256": "7ba2784f1fc1914b19439239a35ab13dcddceeb4ea035279d76752777063c2a1"
+        },
+        {
+          "path": "AppsExtras-331.swift",
+          "sha256": "7ba2784f1fc1914b19439239a35ab13dcddceeb4ea035279d76752777063c2a1"
+        },
+        {
+          "path": "UpdaterMetadata.swift",
+          "sha256": "5f260fe1e24fa322e716a0cc2e96402a670045e1c0f270fa3515a1b28e5944b3"
+        },
+        {
+          "path": "UpdaterMetadata-331.swift",
+          "sha256": "5f260fe1e24fa322e716a0cc2e96402a670045e1c0f270fa3515a1b28e5944b3"
+        }
+      ]
+    },
+    "unsignedIPA": {
+      "releaseDescription": "The GitHub release explicitly describes the asset as unsigned and not self-installable.",
+      "archiveObservation": "No embedded.mobileprovision found; CodeResources files are present. This does not verify the Mach-O signatures.",
+      "sourceAssessment": "The self-update route validates digest, archive bundle/build, then passes the extracted app to installSelf; installSelf has signing paths. It does not require an already provisioned distribution IPA as the download input.",
+      "deviceAssessment": "Source review is not a successful signed on-device update. No device update or signature-validation test executed.",
+      "appsStoreSourceSHA256": "329002e67a8e92487ba3ab068e27b29307847c427f69070e39333376989a30bd"
+    }
+  },
+  "tests": {
+    "pythonCompile": "PASS, both new Python files",
+    "newRegressionMethods": 16,
+    "allPythonTestMethods": 32,
+    "allPythonResult": "PASS",
+    "downloadedAssetVerification": "PASS, full HTTP download, SHA-256, byte count, ZIP CRC, bundle ID and internal build",
+    "commandExactNodeResult": "PASS",
+    "wizardVPNNodeResult": "PASS, five languages",
+    "existingPublicSourceValidator": {
+      "result": "FAIL, also reproduced from unchanged base files",
+      "location": "scripts/validate-public-source.py line 94",
+      "assertion": "len(app[\"versions\"]) == 1",
+      "actualVersions": 5,
+      "changedByThisBranch": false,
+      "testWeakened": false
+    },
+    "swiftOrSimulatorExecution": false,
+    "physicalDeviceExecution": false
+  },
+  "publication": {
+    "performed": false,
+    "ready": false,
+    "liveManifestObserved": {
+      "url": "https://Mirsa-App.github.io/mirsa-update.json",
+      "version": "3.3.1",
+      "build": "8.544.71"
+    },
+    "remainingGates": [
+      "Reconcile the pre-existing public-feed validator failure without weakening acceptance checks.",
+      "Verify a real in-app update from an older installation through normal user signing and preserved app/extension identity.",
+      "If same-build 8.544.73 installations must receive the patch, produce and check a genuinely higher-build release."
+    ],
+    "unchangedChannels": [
+      "apps.json",
+      "source.json",
+      "scripts/mirsa-release-overlay.json",
+      "Alaaaya/Mirsa PR #1"
+    ]
+  }
+}
