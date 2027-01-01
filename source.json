@@ -7,12 +7,26 @@
       "bundleIdentifier": "com.alaa.mirsa",
       "developerName": "Alaa",
       "iconURL": "https://github.com/Alaaaya/Mirsa/releases/download/setup/Mirsa.png",
-      "localizedDescription": "مرسى 3.3.1 (8.544.71): إصلاح التحديث من داخل التطبيق فوق مرسى المثبّت عبر a-Shell لما يكون سجل إضافة Live Activity ناقص، مع فحوص صارمة للتطبيق الأساسي (الفريق وسلسلة المفاتيح ومجموعات التطبيقات).\n\nMirsa 3.3.1 (8.544.71): fixes the in-app update over an a-Shell-installed Mirsa whose Live Activity extension record is missing, with strict parent checks (team, keychain, app groups).",
-      "version": "3.3.1",
-      "versionDate": "2026-12-25",
-      "downloadURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/3.3.1/Mirsa.ipa",
-      "size": 38508094,
+      "localizedDescription": "مرسى 3.7 (8.544.74): إصلاح أعطال الثيمات والتجديد الجماعي والحزمة 4 — التجديد الجماعي صار يشتغل على آيفون عادي مع أسباب فشل واضحة، إصلاح رموز RTL وBusyOverlay وأيقونة مرسى AI والشارة والازدحام فوق الشبكة، عناوين الحقن والإضافات بسطر واحد، فحص arm64e شغال مع رفض الحقن برسالة واضحة، وإزالة الثيم الداكن القسري عن 6 شاشات.\n\nMirsa 3.7 (8.544.74): fixes for theme glitches, bulk renew and bundle 4 — bulk renew now works on a regular iPhone with clear failure reasons, RTL symbols, BusyOverlay, the Mirsa AI icon, the days badge and above-grid clutter are fixed, injection and add-on labels are single-line, arm64e apps can be inspected while injection is refused with a clear message, and the forced dark scheme is removed from 6 screens.",
+      "version": "3.7",
+      "versionDate": "2027-01-01",
+      "downloadURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/3.7/Mirsa.ipa",
+      "size": 39659029,
       "versions": [
+        {
+          "version": "3.7",
+          "buildVersion": "8.544.74",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/3.7/Mirsa.ipa",
+          "size": 39659029,
+          "sha256": "43453a582bf4a0043cd7abd39fa4b234ff53bbbbacdc21ecdde6bfd493241ff7",
+          "minOSVersion": "18.0",
+          "localizedDescription": "مرسى 3.7 (8.544.74): إصلاح أعطال الثيمات والتجديد الجماعي والحزمة 4 — التجديد الجماعي صار يشتغل على آيفون عادي مع أسباب فشل واضحة، إصلاح رموز RTL وBusyOverlay وأيقونة مرسى AI والشارة والازدحام فوق الشبكة، عناوين الحقن والإضافات بسطر واحد، فحص arm64e شغال مع رفض الحقن برسالة واضحة، وإزالة الثيم الداكن القسري عن 6 شاشات.\n\nMirsa 3.7 (8.544.74): fixes for theme glitches, bulk renew and bundle 4 — bulk renew now works on a regular iPhone with clear failure reasons, RTL symbols, BusyOverlay, the Mirsa AI icon, the days badge and above-grid clutter are fixed, injection and add-on labels are single-line, arm64e apps can be inspected while injection is refused with a clear message, and the forced dark scheme is removed from 6 screens.",
+          "releaseNotes": {
+            "ar": "مرسى 3.7 (8.544.74): إصلاحات أعطال الثيمات والتجديد الجماعي والحزمة 4: التجديد الجماعي على آيفون عادي مع أسباب فشل واضحة، إصلاح RTL وBusyOverlay وأيقونة مرسى AI والشارة والازدحام فوق الشبكة، عناوين الحقن والإضافات بسطر واحد، فحص arm64e مع رفض الحقن برسالة واضحة، وإزالة الثيم الداكن القسري عن 6 شاشات.",
+            "en": "Mirsa 3.7 (8.544.74): fixes for theme glitches, bulk renew and bundle 4: bulk renew on a regular iPhone with clear failure reasons, RTL/BusyOverlay/icon/badge/clutter fixes, single-line injection and add-on labels, arm64e inspection with injection refused by a clear message, and removing the forced dark scheme from 6 screens."
+          }
+        },
         {
           "version": "3.3.1",
           "buildVersion": "8.544.71",
@@ -138,8 +152,8 @@
           "sourceSHA256": "c09d620f167139c97d31a8721b4b3ef0ad586bb165c5658cda83be76973182c0"
         }
       ],
-      "sourceURL": "https://github.com/Alaaaya/Mirsa-iOS/archive/5df5234b711d758a6a5a5932c00f993ce8ee69f7.zip",
-      "sourceSHA256": "872e75415f145c2e886b5feed3ed06281f7e380bc391a2b1bac7341c740bad0d",
+      "sourceURL": "https://github.com/Alaaaya/Mirsa-iOS/archive/eff4f85695c7925736ac7001bb9b9fbbc9135241.zip",
+      "sourceSHA256": "0ce6b8fcb6491ba24026f90877f810e7a438f8c43b9f91773123fbe5fb250d20",
       "license": "GPL-3.0",
       "screenshotURLs": [
         "https://raw.githubusercontent.com/Alaaaya/Mirsa/main/assets/branding/ar-home.jpg",
@@ -156,8 +170,8 @@
         ]
       },
       "tintColor": "7C83FF",
-      "buildVersion": "8.544.71",
-      "sha256": "b5cd4b1ac9317959be9b85387f41d42b1638a60eaf19a77e608da62e3861ed42"
+      "buildVersion": "8.544.74",
+      "sha256": "43453a582bf4a0043cd7abd39fa4b234ff53bbbbacdc21ecdde6bfd493241ff7"
     },
     {
       "name": "Mirsa Setup",
