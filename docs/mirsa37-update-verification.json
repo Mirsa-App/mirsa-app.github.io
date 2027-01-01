@@ -1,0 +1,69 @@
+{
+  "checkedAt": "2027-01-01T12:38:02Z",
+  "scope": "Publish Mirsa 3.7 (8.544.74): GitHub Release 3.7, in-app update manifest, public feed, mirror overlay. No IPA modification and no device installation.",
+  "websiteRepository": "Mirsa-App/mirsa-app.github.io",
+  "websiteBaseCommit": "80378e83372194a5be2749f2b997e569cf102db9",
+  "branch": "alaa/publish-mirsa-37",
+  "releaseRepository": "Alaaaya/Mirsa-iOS",
+  "releaseTag": "3.7",
+  "releaseURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/tag/3.7",
+  "releaseId": 506459611,
+  "releaseSourceCommit": "eff4f85695c7925736ac7001bb9b9fbbc9135241",
+  "releaseAssetId": 983674677,
+  "build": {
+    "workflow": "precise-build.yml",
+    "mode": "private-device",
+    "runId": 53132796685,
+    "head": "eff4f85695c7925736ac7001bb9b9fbbc9135241",
+    "conclusion": "success",
+    "note": "The first attempt failed only in the timing-sensitive source gate scripts/tests/test_theme_runner69.py::test_unterminated_output_retained (child exited before writing its line on the macOS runner; the same gate and scripts were unchanged from the previous green build 52819701144). Rerunning the failed job passed and the build completed.",
+    "artifact": "Mirsa69-verified-device-artifact"
+  },
+  "asset": {
+    "metadata_and_download_verified": true,
+    "release_version": "3.7",
+    "ipa_version": "3.7",
+    "build": "8.544.74",
+    "sha256": "43453a582bf4a0043cd7abd39fa4b234ff53bbbbacdc21ecdde6bfd493241ff7",
+    "size": 39659029,
+    "ipa_url": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/3.7/Mirsa.ipa",
+    "marketing_version_matches": true,
+    "device_update_tested": false,
+    "signature_validated": false,
+    "publication_ready": false
+  },
+  "sourceArchive": {
+    "sourceURL": "https://github.com/Alaaaya/Mirsa-iOS/archive/eff4f85695c7925736ac7001bb9b9fbbc9135241.zip",
+    "sourceSHA256": "0ce6b8fcb6491ba24026f90877f810e7a438f8c43b9f91773123fbe5fb250d20"
+  },
+  "ipaInspection": {
+    "bundleIdentifier": "com.alaa.mirsa",
+    "CFBundleShortVersionString": "3.7",
+    "CFBundleVersion": "8.544.74",
+    "MinimumOSVersion": "18.0",
+    "embeddedMobileProvision": false,
+    "zipTest": "OK",
+    "zipEntries": 161,
+    "binaryMarkersPresent": ["arm64e_injection_unsupported", "bulkRenewFailureDetails", "ExpiryVerification"]
+  },
+  "changedFiles": [
+    "mirsa-update.json",
+    "scripts/mirsa-release-overlay.json",
+    "apps.json",
+    "source.json"
+  ],
+  "tests": {
+    "pythonUnittestDiscover": "PASS, 51 tests",
+    "validatePublicSourceWithIPA": "PASS with the downloaded 3.7 IPA (size, digest, plist version/build/minOS and privacy keys)",
+    "verifyUpdateManifest": "PASS against the live GitHub release 3.7 and the downloaded IPA",
+    "overlaySimulation": "PASS: applying the updated overlay to the upstream feed produces the same Mirsa entry as the committed source.json",
+    "nodeCommandExact": "not rerun (no Node runtime in this environment)",
+    "deviceTest": "Not performed; owner responsibility, not a publication prerequisite."
+  },
+  "publication": {
+    "releasePublished": true,
+    "releaseIsLatest": true,
+    "publishedAt": "2027-01-01T12:37:13Z",
+    "siteMerge": "pending at this recording"
+  }
+}
