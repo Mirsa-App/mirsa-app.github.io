@@ -7,12 +7,26 @@
       "bundleIdentifier": "com.alaa.mirsa",
       "developerName": "Alaa",
       "iconURL": "https://github.com/Alaaaya/Mirsa/releases/download/setup/Mirsa.png",
-      "localizedDescription": "مرسى 3.7 (8.544.74): إصلاح أعطال الثيمات والتجديد الجماعي والحزمة 4 — التجديد الجماعي صار يشتغل على آيفون عادي مع أسباب فشل واضحة، إصلاح رموز RTL وBusyOverlay وأيقونة مرسى AI والشارة والازدحام فوق الشبكة، عناوين الحقن والإضافات بسطر واحد، فحص arm64e شغال مع رفض الحقن برسالة واضحة، وإزالة الثيم الداكن القسري عن 6 شاشات.\n\nMirsa 3.7 (8.544.74): fixes for theme glitches, bulk renew and bundle 4 — bulk renew now works on a regular iPhone with clear failure reasons, RTL symbols, BusyOverlay, the Mirsa AI icon, the days badge and above-grid clutter are fixed, injection and add-on labels are single-line, arm64e apps can be inspected while injection is refused with a clear message, and the forced dark scheme is removed from 6 screens.",
-      "version": "3.7",
-      "versionDate": "2027-01-01",
-      "downloadURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/3.7/Mirsa.ipa",
-      "size": 39659029,
+      "localizedDescription": "مرسى 3.8 (8.544.75): استرجاع سجل التطبيقات المحذوفة من الآيفون وزر «مشاركة أو حفظ ملف الاقتران» — زر «محذوف من الآيفون…» بقائمة التطبيقات بيشيل سجل التطبيق من قائمة مرسى فقط بعد تأكيد صريح، وبيحافظ على كل الملفات والنسخ الاحتياطية بدون ما يحذف التطبيق من الآيفون، وزر «مشاركة أو حفظ ملف الاقتران» بشاشة الاقتران بيفتح مركز المشاركة (AirDrop وتطبيقات المشاركة و«حفظ في الملفات») بعد تنبيه تأكيد.\n\nMirsa 3.8 (8.544.75): record-only recovery for apps deleted from the iPhone and a Share or Save Pairing File button — the «Already deleted from iPhone…» app menu item removes only the Mirsa list entry after explicit confirmation, keeping all files and backups without uninstalling anything, and the pairing screen's «Share or Save Pairing File» button opens the share sheet (AirDrop, share apps and Save to Files) behind a confirmation alert.",
+      "version": "3.8",
+      "versionDate": "2027-01-02",
+      "downloadURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/3.8/Mirsa.ipa",
+      "size": 39679331,
       "versions": [
+        {
+          "version": "3.8",
+          "buildVersion": "8.544.75",
+          "date": "2027-01-02",
+          "downloadURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/3.8/Mirsa.ipa",
+          "size": 39679331,
+          "sha256": "a854c6c304d38f59df2650dfe451f36109ff4fe802f102053531011db06e053e",
+          "minOSVersion": "18.0",
+          "localizedDescription": "مرسى 3.8 (8.544.75): استرجاع سجل التطبيقات المحذوفة من الآيفون وزر «مشاركة أو حفظ ملف الاقتران» — زر «محذوف من الآيفون…» بقائمة التطبيقات بيشيل سجل التطبيق من قائمة مرسى فقط بعد تأكيد صريح، وبيحافظ على كل الملفات والنسخ الاحتياطية بدون ما يحذف التطبيق من الآيفون، وزر «مشاركة أو حفظ ملف الاقتران» بشاشة الاقتران بيفتح مركز المشاركة (AirDrop وتطبيقات المشاركة و«حفظ في الملفات») بعد تنبيه تأكيد.\n\nMirsa 3.8 (8.544.75): record-only recovery for apps deleted from the iPhone and a Share or Save Pairing File button — the «Already deleted from iPhone…» app menu item removes only the Mirsa list entry after explicit confirmation, keeping all files and backups without uninstalling anything, and the pairing screen's «Share or Save Pairing File» button opens the share sheet (AirDrop, share apps and Save to Files) behind a confirmation alert.",
+          "releaseNotes": {
+            "ar": "مرسى 3.8 (8.544.75): استرجاع سجل التطبيقات المحذوفة من الآيفون (زر «محذوف من الآيفون…» بعد تأكيد، بإزالة سجل مرسى فقط مع الحفاظ على كل الملفات والنسخ الاحتياطية) وزر «مشاركة أو حفظ ملف الاقتران» بشاشة الاقتران بعد تنبيه تأكيد (AirDrop وتطبيقات المشاركة و«حفظ في الملفات»).",
+            "en": "Mirsa 3.8 (8.544.75): record-only recovery for apps deleted from the iPhone (an «Already deleted from iPhone…» button after confirmation removes only the Mirsa record while keeping all files and backups) and a «Share or Save Pairing File» button on the pairing screen behind a confirmation alert (AirDrop, share apps and Save to Files)."
+          }
+        },
         {
           "version": "3.7",
           "buildVersion": "8.544.74",
@@ -152,8 +166,8 @@
           "sourceSHA256": "c09d620f167139c97d31a8721b4b3ef0ad586bb165c5658cda83be76973182c0"
         }
       ],
-      "sourceURL": "https://github.com/Alaaaya/Mirsa-iOS/archive/eff4f85695c7925736ac7001bb9b9fbbc9135241.zip",
-      "sourceSHA256": "0ce6b8fcb6491ba24026f90877f810e7a438f8c43b9f91773123fbe5fb250d20",
+      "sourceURL": "https://github.com/Alaaaya/Mirsa-iOS/archive/d55217cc5cd842eb1c0dc0c1e033ca66473bf9aa.zip",
+      "sourceSHA256": "8c19b62fd00113cd0ae1ef1e8443e2cee4d5092c541287c514e8beb5f6f92133",
       "license": "GPL-3.0",
       "screenshotURLs": [
         "https://raw.githubusercontent.com/Alaaaya/Mirsa/main/assets/branding/ar-home.jpg",
@@ -170,8 +184,8 @@
         ]
       },
       "tintColor": "7C83FF",
-      "buildVersion": "8.544.74",
-      "sha256": "43453a582bf4a0043cd7abd39fa4b234ff53bbbbacdc21ecdde6bfd493241ff7"
+      "buildVersion": "8.544.75",
+      "sha256": "a854c6c304d38f59df2650dfe451f36109ff4fe802f102053531011db06e053e"
     },
     {
       "name": "Mirsa Setup",
