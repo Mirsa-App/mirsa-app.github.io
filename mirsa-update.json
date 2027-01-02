@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "version": "3.7",
-  "build": "8.544.74",
-  "ipa_url": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/3.7/Mirsa.ipa",
-  "sha256": "43453a582bf4a0043cd7abd39fa4b234ff53bbbbacdc21ecdde6bfd493241ff7",
-  "size": 39659029,
+  "version": "3.8",
+  "build": "8.544.75",
+  "ipa_url": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/3.8/Mirsa.ipa",
+  "sha256": "a854c6c304d38f59df2650dfe451f36109ff4fe802f102053531011db06e053e",
+  "size": 39679331,
   "notes": {
-    "ar": "مرسى 3.7: إصلاح أعطال الثيمات والتجديد الجماعي والحزمة 4 (فحص arm64e، عناوين الحقن والإضافات، وإزالة الثيم الداكن القسري). الرقم داخل IPA هو 3.7 والبناء 8.544.74. ملف الإصدار غير موقّع للتثبيت المباشر ويحتاج توقيع المستخدم. نجاح التحديث من داخل التطبيق على جهاز فعلي لم يُتحقق منه بعد.",
-    "en": "Mirsa 3.7: fixes for theme glitches, bulk renew, and bundle 4 (arm64e inspection, injection and add-on labels, and removing the forced dark scheme). The IPA internal version is 3.7, build 8.544.74. The release asset is unsigned for direct installation and requires user signing. An in-app update on a physical device has not yet been verified."
+    "ar": "مرسى 3.8: استرجاع سجل التطبيقات المحذوفة من الآيفون (زر «محذوف من الآيفون…» بعد تأكيد، بإزالة سجل مرسى فقط مع الحفاظ على كل الملفات والنسخ الاحتياطية)، وزر «مشاركة أو حفظ ملف الاقتران» (AirDrop/تطبيقات/«حفظ في الملفات») بعد تنبيه تأكيد. الرقم داخل IPA هو 3.8 والبناء 8.544.75. ملف الإصدار غير موقّع للتثبيت المباشر ويحتاج توقيع المستخدم. نجاح التحديث من داخل التطبيق على جهاز فعلي لم يُتحقق منه بعد.",
+    "en": "Mirsa 3.8: record-only recovery for apps deleted from the iPhone (an «Already deleted from iPhone…» button after confirmation removes only the Mirsa record while keeping all files and backups), and a «Share or Save Pairing File» button (AirDrop/apps/Save to Files) behind a confirmation alert. The IPA internal version is 3.8, build 8.544.75. The release asset is unsigned for direct installation and requires user signing. An in-app update on a physical device has not yet been verified."
   },
   "bundle_id": "com.alaa.mirsa"
 }
