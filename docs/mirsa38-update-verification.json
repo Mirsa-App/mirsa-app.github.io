@@ -1,0 +1,69 @@
+{
+  "checkedAt": "2027-01-02T13:34:00Z",
+  "scope": "Publish Mirsa 3.8 (8.544.75): GitHub Release 3.8, in-app update manifest, public feed, mirror overlay. No IPA modification and no device installation.",
+  "websiteRepository": "Mirsa-App/mirsa-app.github.io",
+  "websiteBaseCommit": "1c4082c95f2aa0123de743c8fab4ec5869cebc23",
+  "branch": "alaa/publish-mirsa-38",
+  "releaseRepository": "Alaaaya/Mirsa-iOS",
+  "releaseTag": "3.8",
+  "releaseURL": "https://github.com/Alaaaya/Mirsa-iOS/releases/tag/3.8",
+  "releaseId": 507651077,
+  "releaseSourceCommit": "d55217cc5cd842eb1c0dc0c1e033ca66473bf9aa",
+  "releaseAssetId": 989849724,
+  "build": {
+    "workflow": "precise-build.yml",
+    "mode": "private-device",
+    "runId": 53296968484,
+    "head": "d55217cc5cd842eb1c0dc0c1e033ca66473bf9aa",
+    "conclusion": "success",
+    "note": "Single private-device run on the merge commit of PR #17 (Kat's stale-record-recovery patch, pairing file share/save, 3.8/8.544.75 bump) and PR #18 (share button on the live SetupPairingSheet). Gates passed; no rerun needed.",
+    "artifact": "Mirsa69-verified-device-artifact"
+  },
+  "asset": {
+    "metadata_and_download_verified": true,
+    "release_version": "3.8",
+    "ipa_version": "3.8",
+    "build": "8.544.75",
+    "sha256": "a854c6c304d38f59df2650dfe451f36109ff4fe802f102053531011db06e053e",
+    "size": 39679331,
+    "ipa_url": "https://github.com/Alaaaya/Mirsa-iOS/releases/download/3.8/Mirsa.ipa",
+    "marketing_version_matches": true,
+    "device_update_tested": false,
+    "signature_validated": false,
+    "publication_ready": false
+  },
+  "sourceArchive": {
+    "sourceURL": "https://github.com/Alaaaya/Mirsa-iOS/archive/d55217cc5cd842eb1c0dc0c1e033ca66473bf9aa.zip",
+    "sourceSHA256": "8c19b62fd00113cd0ae1ef1e8443e2cee4d5092c541287c514e8beb5f6f92133"
+  },
+  "ipaInspection": {
+    "bundleIdentifier": "com.alaa.mirsa",
+    "CFBundleShortVersionString": "3.8",
+    "CFBundleVersion": "8.544.75",
+    "MinimumOSVersion": "18.0",
+    "embeddedMobileProvision": false,
+    "zipTest": "OK",
+    "zipEntries": 161,
+    "binaryMarkersPresent": ["forgetRealAppRecord", "Already deleted from iPhone", "real-app-record-recovery-", "Share or Save Pairing File", "square.and.arrow.up"]
+  },
+  "changedFiles": [
+    "mirsa-update.json",
+    "scripts/mirsa-release-overlay.json",
+    "apps.json",
+    "source.json"
+  ],
+  "tests": {
+    "pythonUnittestDiscover": "PASS, 33 tests",
+    "validatePublicSourceWithIPA": "PASS with the downloaded 3.8 IPA (size, digest, plist version/build/minOS and privacy keys)",
+    "verifyUpdateManifest": "PASS against the live GitHub release 3.8 and the downloaded IPA",
+    "overlaySimulation": "PASS: applying the updated overlay to the upstream feed produces the same Mirsa entry as the committed source.json",
+    "nodeCommandExact": "not rerun (no Node runtime in this environment)",
+    "deviceTest": "Not performed; owner responsibility, not a publication prerequisite."
+  },
+  "publication": {
+    "releasePublished": true,
+    "releaseIsLatest": true,
+    "publishedAt": "2027-01-02T13:32:56Z",
+    "siteMerge": "pending at this recording"
+  }
+}
